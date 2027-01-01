@@ -21,6 +21,7 @@ public:
         int count1 = 0;
         int count2 = 0;
 
+        // count 0s,1s,2s
         while (curr)
         {
             if (curr->data == 0)
@@ -42,16 +43,19 @@ public:
 
         curr = head;
 
+        // place 0s
         while (count0--)
         {
             curr->data = 0;
             curr = curr->next;
         }
+        // place 1s
         while (count1--)
         {
             curr->data = 1;
             curr = curr->next;
         }
+        // place 2s
         while (count2--)
         {
             curr->data = 2;
